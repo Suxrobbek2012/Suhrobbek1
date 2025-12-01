@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Вежливость природных ресурсов — Слайды</title>
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#16a34a;
+      --muted:#94a3b8;
+    }
+    html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+    body{
+      background:linear-gradient(180deg,#071024 0%, #082133 100%);
+      color:#e6eef8;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:20px;
+    }
+    .deck{
+      width:100%;
+      max-width:1200px;
+      min-height:600px;
+      padding:28px;
+      box-sizing:border-box;
+    }
+    .slide{
+      display:none;
+      background:rgba(255,255,255,0.03);
+      border-radius:14px;
+      padding:36px;
+      box-shadow:0 10px 30px rgba(2,6,23,0.6);
+      height:100%;
+      position:relative;
+      overflow:auto;
+    }
+    .slide.active{display:block}
+    h1,h2{margin:0 0 12px 0}
+    h1{font-size:36px}
+    h2{font-size:24px;color:var(--accent)}
+    p{color:var(--muted);line-height:1.6;font-size:16px}
+    .hero{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+    .hero .img{flex:1;max-width:48%;border-radius:12px;overflow:hidden}
+    .hero img{width:100%;height:100%;object-fit:cover;display:block}
+    .hero .text{flex:1;min-width:300px}
+    .footer{position:absolute;left:28px;bottom:18px;color:var(--muted);font-size:13px}
+    .controls{
+      position:fixed;
+      left:0;right:0;bottom:0;
+      display:flex;gap:14px;
+      justify-content:center;
+      padding:14px;
+      background:rgba(0,0,0,0.35);
+      backdrop-filter:blur(6px);
+      z-index:20;
+    }
+    button{
+      background:rgba(255,255,255,0.06);
+      border:1px solid rgba(255,255,255,0.12);
+      color:#dff3e6;
+      padding:14px 24px;
+      font-size:18px;
+      border-radius:14px;
+      cursor:pointer;
+      touch-action:manipulation;
+    }
+    .thumbs{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:12px}
+    .thumbs img{width:96px;height:64px;object-fit:cover;border-radius:8px;border:2px solid rgba(255,255,255,0.04);cursor:pointer}
+    .notes{position:absolute;right:28px;top:28px;color:var(--muted);font-size:13px}
+    .big-img{width:48%;height:300px;object-fit:cover;border-radius:12px;cursor:pointer}
+    ul{padding-left:18px}
+    .refs{font-size:13px;color:var(--muted)}
+    @media(max-width:900px){
+      body{align-items:flex-start;padding-top:20px}
+      .deck{height:auto;padding:14px}
+      .slide{padding:22px}
+      .hero{flex-direction:column}
+      .hero .img,.big-img{width:100%;height:200px}
+      .controls button{padding:12px 18px;font-size:16px}
+    }
+  </style>
+</head>
+<body>
+  <div class="deck" role="region" aria-label="Презентация: Вежливость природных ресурсов">
+
+    <!-- Slide 1 -->
+    <section class="slide active" data-index="0">
+      <div class="hero">
+        <div class="text">
+          <h1>Вежливость природных ресурсов</h1>
+          <h2>Сохраняем природу для будущих поколений</h2>
+          <p>Эта презентация расскажет, как экономно использовать воду, леса, землю и энергию. С помощью простых шагов каждый человек может помочь планете.</p>
+          <div class="thumbs">
+            <a href="https://unsplash.com/photos/JmuyB_LibRo" target="_blank"><img src="https://images.unsplash.com/photo-1503264116251-35a269479413?q=80&w=400" alt="Лес"></a>
+            <a href="https://unsplash.com/photos/6anudmpILw4" target="_blank"><img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=400" alt="Вода"></a>
+            <a href="https://unsplash.com/photos/VWcPlbHglYc" target="_blank"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=400" alt="Природа"></a>
+          </div>
+        </div>
+        <div class="img">
+          <a href="https://unsplash.com/photos/1Z2niiBPg5A" target="_blank"><img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=800" alt="Экология"></a>
+        </div>
+      </div>
+      <div class="notes">Слайд 1 из 6</div>
+      <div class="footer">Источник: Unsplash / VSCode</div>
+    </section>
+
+    <!-- Slide 2 -->
+    <section class="slide" data-index="1">
+      <h1>Что значит «вежливость» к ресурсам?</h1>
+      <p>Вежливость к природе — это экономное и уважительное использование воды, леса, почвы и энергии. Смысл — использовать ресурсы разумно, не причиняя вреда планете.</p>
+      <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:18px">
+        <img class="big-img" src="https://images.unsplash.com/photo-1508830524289-0adcbe822b40?q=80&w=600" alt="Экономия ресурсов" onclick="window.open('https://unsplash.com/photos/6anudmpILw4')">
+        <div>
+          <h2>Примеры действий</h2>
+          <ul>
+            <li>Сокращение расхода воды: короткий душ, починка кранов.</li>
+            <li>Сохранение лесов: меньше вырубки, больше посадок деревьев.</li>
+            <li>Энергоэффективность: выключаем свет, экономим электроэнергию.</li>
+            <li>Ответственное использование бумаги и переработка отходов.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="notes">Слайд 2 из 6</div>
+    </section>
+
+    <!-- Slide 3 -->
+    <section class="slide" data-index="2">
+      <h1>Вода — ценный ресурс</h1>
+      <p>Вода нужна каждому человеку, животным и растениям. Ее экономия помогает сохранить экосистемы и уменьшить расходы на коммунальные услуги.</p>
+      <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:18px">
+        <img class="big-img" src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=600" alt="Вода" onclick="window.open('https://unsplash.com/photos/6anudmpILw4')">
+        <div>
+          <h2>Как экономить воду</h2>
+          <ul>
+            <li>Собирать дождевую воду для полива растений.</li>
+            <li>Использовать воду повторно (например, после мытья овощей).</li>
+            <li>Проверять трубы и краны на протечки.</li>
+            <li>Выключать воду при чистке зубов.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="notes">Слайд 3 из 6</div>
+    </section>
+
+    <!-- Slide 4 -->
+    <section class="slide" data-index="3">
+      <h1>Леса и почва</h1>
+      <p>Леса поглощают CO₂, поддерживают биоразнообразие и предотвращают эрозию почвы. Бережное отношение к земле обеспечивает устойчивое будущее.</p>
+      <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:18px">
+        <img class="big-img" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=600" alt="Лес" onclick="window.open('https://unsplash.com/photos/VWcPlbHglYc')">
+        <div>
+          <h2>Что можно сделать</h2>
+          <ul>
+            <li>Не бросать мусор в лесу.</li>
+            <li>Поддерживать посадку деревьев.</li>
+            <li>Использовать бумагу рационально и перерабатывать.</li>
+            <li>Участвовать в эко-акциях и волонтёрских проектах.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="notes">Слайд 4 из 6</div>
+    </section>
+
+    <!-- Slide 5 -->
+    <section class="slide" data-index="4">
+      <h1>Энергия и её экономия</h1>
+      <p>Снижение потребления энергии уменьшает нагрузку на планету и экономит ресурсы. LED-лампы, выключение приборов и возобновляемая энергия — простые решения.</p>
+      <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:18px">
+        <img class="big-img" src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=600" alt="Энергия" onclick="window.open('https://unsplash.com/photos/JmuyB_LibRo')">
+        <div>
+          <h2>Советы</h2>
+          <ul>
+            <li>Переход на LED-лампы.</li>
+            <li>Выключение приборов, если они не нужны.</li>
+            <li>Поддержка солнечных и ветровых проектов.</li>
+            <li>Снижение использования пластиковых приборов и батареек.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="notes">Слайд 5 из 6</div>
+    </section>
+
+    <!-- Slide 6 -->
+    <section class="slide" data-index="5">
+      <h1>Начни прямо сейчас</h1>
+      <p>Даже маленькие действия каждого человека суммируются в большой эффект. Начни сортировать мусор, экономить воду и энергию, учи друзей и семью заботе о природе.</p>
+      <h2>Ссылки на изображения</h2>
+      <div class="refs">
+        <ol>
+          <li><a href="https://unsplash.com/photos/JmuyB_LibRo" target="_blank">Лес / природа</a></li>
+          <li><a href="https://unsplash.com/photos/6anudmpILw4" target="_blank">Вода</a></li>
+          <li><a href="https://unsplash.com/photos/VWcPlbHglYc" target="_blank">Лес</a></li>
+          <li><a href="https://unsplash.com/photos/1Z2niiBPg5A" target="_blank">Экология</a></li>
+        </ol>
+      </div>
+      <div class="footer">Можно сохранить как PDF через печать — "Save as PDF"</div>
+      <div class="notes">Слайд 6 из 6</div>
+    </section>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="prevBtn">Назад</button>
+      <button id="nextBtn">Вперёд</button>
+      <button id="startBtn">Начало</button>
+    </div>
+  </div>
+
+  <script>
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    let idx = 0;
+    const show = i => {
+      slides.forEach(s => s.classList.remove('active'));
+      slides[i].classList.add('active');
+      idx = i;
+    }
+    document.getElementById('prevBtn').addEventListener('click', ()=> show((idx-1+slides.length)%slides.length));
+    document.getElementById('nextBtn').addEventListener('click', ()=> show((idx+1)%slides.length));
+    document.getElementById('startBtn').addEventListener('click', ()=> show(0));
+    document.addEventListener('keydown', e=>{
+      if(e.key === 'ArrowRight') show((idx+1)%slides.length);
+      if(e.key === 'ArrowLeft') show((idx-1+slides.length)%slides.length);
+      if(e.key === 'Home') show(0);
+      if(e.key === 'End') show(slides.length-1);
+    });
+  </script>
+</body>
+</html>
